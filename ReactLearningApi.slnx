@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Application/Application.csproj" Id="729a552e-f0b6-49b8-a5e2-9451df11f97e" />
+  <Project Path="Data/Data.csproj" Id="daefcafd-50c5-4b1f-acd6-69bf498013da" />
+  <Project Path="Domain/Domain.csproj" Id="524cbac7-99fb-4237-a880-b65675a7853e" />
+  <Project Path="ReactLearningApi/ReactLearningApi.csproj" />
+</Solution>
